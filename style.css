@@ -1,0 +1,146 @@
+body{
+    background-color: #fff5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Área principal */
+main{
+    background-color: rgba(255, 182, 193, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Título */
+#titulo{
+    color: #ff4f81;
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+
+/* Descrição */
+#descricao{
+    color: #555;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+/* Texto de boas-vindas */
+#bemvindo{
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Navegação */
+.navegacao{
+    display: inline-block;
+    margin: 10px;
+}
+
+.navegacao a{
+    text-decoration: none;
+    color: white;
+    background-color: #ff69b4;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.navegacao a:hover{
+    background-color: #ff4f81;
+}
+
+/* Títulos das receitas */
+h2{
+    color: #ff4f81;
+    margin-top: 40px;
+}
+
+h3{
+    color: #c94f7c;
+    font-size: 28px;
+}
+
+/* Subtítulos */
+h5{
+    color: #ff4f81;
+    font-size: 18px;
+}
+
+/* Parágrafos */
+p{
+    font-size: 17px;
+}
+
+/* Imagens */
+img{
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Listas */
+ul, ol{
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 8px rgba(0,0,0,0.1);
+}
+
+li{
+    margin-bottom: 8px;
+}
+
+/* Links */
+a{
+    color: #ff4f81;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #c94f7c;
+}
+
+/* Tabela */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th{
+    background-color: #ffb6c1;
+    padding: 12px;
+}
+
+td{
+    padding: 12px;
+}
+
+th, td{
+    border: 1px solid #ddd;
+}
+
+/* Efeito nas receitas */
+img:hover{
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+iframe{
+    display: block;
+    margin-bottom: 15px;
+}
+
+a{
+    display: block;
+    margin-top: 10px;
+}
